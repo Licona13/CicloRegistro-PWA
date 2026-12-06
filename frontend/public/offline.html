@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modo sin conexión · CICLOREGISTRO PWA</title>
+    <style>
+      body {
+        font-family: system-ui, -apple-system, sans-serif;
+        background: #111318;
+        color: #f4f4f5;
+        display: grid;
+        place-items: center;
+        min-height: 100vh;
+        margin: 0;
+        padding: 1.5rem;
+      }
+      .card {
+        max-width: 440px;
+        background: #1c2028;
+        border: 1px solid #2e3440;
+        border-top: 4px solid #c81e1e;
+        border-radius: 12px;
+        padding: 2rem;
+        text-align: center;
+      }
+      h1 { font-size: 1.35rem; margin-top: 0; color: #ffffff; }
+      p { color: #cbd5e1; line-height: 1.5; font-size: 0.95rem; }
+      button {
+        margin-top: 1rem;
+        background: #c81e1e;
+        color: #ffffff;
+        border: none;
+        padding: 0.75rem 1.25rem;
+        border-radius: 8px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>Sin conexión a internet</h1>
+      <p>
+        CICLOREGISTRO PWA detectó que no hay red disponible en este momento.
+        Las acciones críticas (asignar dorsales, validar pagos o cambiar cupos) requieren conexión con el servidor.
+      </p>
+      <p>Si ya cargaste la aplicación previamente, recarga para abrir la vista en caché y consultar tus datos sincronizados.</p>
+      <button onclick="location.reload()">Reintentar conexión</button>
+    </div>
+  </body>
+</html>
